@@ -9,7 +9,7 @@
 # 
 #     usage: ./driver.sh
 # 
-
+#1.기존 동작 2. 동시성 3. 캐싱
 # Point values
 MAX_BASIC=40
 MAX_CONCURRENCY=15
